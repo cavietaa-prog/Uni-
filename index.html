@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mis Notas</title>
   <link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Mis Notas">
-<meta name="theme-color" content="#d870a8">
+  <link rel="apple-touch-icon" href="icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Mis Notas">
+  <meta name="theme-color" content="#d870a8">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -24,12 +24,15 @@
       <input id="nombreSemestre" placeholder="Ej: 2026-1">
       <button id="agregarSemestre">Agregar semestre</button>
     </div>
+
     <div id="listaSemestres"></div>
+
     <div class="tarjeta">
-  <h2>Copia de seguridad 💾</h2>
-  <textarea id="copia" placeholder="Aquí aparece o pegas tu copia..."></textarea>
-  <button onclick="exportar()">Crear copia</button>
-  <button onclick="importar()">Restaurar copia</button>
+      <h2>Copia de seguridad 💾</h2>
+      <textarea id="copia" placeholder="Aquí aparece o pegas tu copia..."></textarea>
+      <button onclick="exportar()">Crear copia</button>
+      <button onclick="importar()">Restaurar copia</button>
+    </div>
   </div>
 
   <div id="detalle" style="display:none"></div>
