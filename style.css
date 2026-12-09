@@ -1,0 +1,239 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fdf2f8;
+  color: #4a3b52;
+  margin: 0;
+  padding: 24px;
+}
+
+h1 {
+  text-align: center;
+  color: #c0568f;
+}
+
+.tarjeta {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 6px 20px rgba(192, 86, 143, 0.15);
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #f3c6dd;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 12px;
+  width: 100%;
+  padding: 12px;
+  background: #d870a8;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+}
+.tarjeta h2, .semestre h2 {
+  margin-top: 0;
+  color: #c0568f;
+  font-size: 18px;
+}
+
+.semestre {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 6px 20px rgba(192, 86, 143, 0.15);
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.materia {
+  background: #fdf2f8;
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.fila {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.fila input {
+  flex: 1;
+}
+
+.fila input.chico {
+  flex: 0 0 70px;
+}
+
+.fila button {
+  margin-top: 0;
+  width: auto;
+  padding: 0 16px;
+}
+.materia {
+  cursor: pointer;
+}
+
+.volver {
+  display: block;
+  width: auto;
+  max-width: 400px;
+  margin: 0 auto 10px auto;
+  background: transparent;
+  color: #c0568f;
+  text-align: left;
+  padding: 8px 0;
+}
+
+.aviso {
+  background: #f5e6ff;
+  border-radius: 12px;
+  padding: 12px;
+  font-weight: 600;
+  color: #7a3b9e;
+}
+
+.alerta {
+  color: #d1495b;
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.nombreComp {
+  flex: 1;
+  align-self: center;
+}
+
+.borrar {
+  background: #f3c6dd;
+  color: #c0568f;
+  width: 40px;
+  padding: 0;
+}
+
+.notaCorte {
+  margin-top: 12px;
+  font-weight: 600;
+  color: #c0568f;
+}select {
+  padding: 12px;
+  border: 2px solid #f3c6dd;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 16px;
+  background: white;
+  color: #4a3b52;
+}
+
+.fila select {
+  flex: 1;
+}
+
+.hoy {
+  background: linear-gradient(135deg, #f8d4e8, #e9d5ff);
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 400px;
+  margin: 0 auto 20px auto;
+  box-shadow: 0 6px 20px rgba(192, 86, 143, 0.15);
+  box-sizing: border-box;
+}
+
+.hoy h2 {
+  margin: 0 0 12px 0;
+  color: #8a2f6a;
+  font-size: 18px;
+}
+
+.claseHoy {
+  background: white;
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.claseHoy .hora {
+  font-size: 13px;
+  color: #c0568f;
+  font-weight: 600;
+}
+
+.claseHoy .nombre {
+  font-weight: 600;
+  margin: 2px 0;
+}
+
+.claseHoy .estado {
+  font-size: 13px;
+  color: #7a3b9e;
+}
+
+.sinClases {
+  margin: 0;
+  color: #8a2f6a;
+}
+.promedios {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 400px;
+  margin: 0 auto 20px auto;
+  box-shadow: 0 6px 20px rgba(192, 86, 143, 0.15);
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.promedios h2 {
+  margin: 0 0 8px 0;
+  color: #c0568f;
+  font-size: 18px;
+}
+
+.numeroGrande {
+  font-size: 42px;
+  font-weight: 600;
+  color: #8a2f6a;
+  margin: 0;
+}
+
+.pequeno {
+  font-size: 13px;
+  color: #9a8aa5;
+  margin: 4px 0 0 0;
+}
+
+.promSemestre {
+  background: #f5e6ff;
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin-top: 12px;
+  font-weight: 600;
+  color: #7a3b9e;
+  font-size: 14px;
+}
+textarea {
+  width: 100%;
+  height: 80px;
+  padding: 12px;
+  border: 2px solid #f3c6dd;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+}
